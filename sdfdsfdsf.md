@@ -1,1 +1,1 @@
-testing testing testing
+[ez.no](ez.no)
